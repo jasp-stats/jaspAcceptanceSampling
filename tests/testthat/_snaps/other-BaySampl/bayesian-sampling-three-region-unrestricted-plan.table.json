@@ -49,13 +49,13 @@
       {
         "format": "sf:4;dp:3",
         "name": "prior_p",
-        "title": "Prior P(N8 < RQL)",
+        "title": "Prior P(θ < RQL)",
         "type": "number"
       },
       {
         "format": "sf:4;dp:3",
         "name": "post_p",
-        "title": "Posterior P(N8 < RQL)",
+        "title": "Posterior P(θ < RQL)",
         "type": "number"
       },
       {

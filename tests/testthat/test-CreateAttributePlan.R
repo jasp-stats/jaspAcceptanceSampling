@@ -156,7 +156,6 @@ test_that("Create attribute plan - AOQ Curve match", {
   # 4.2 Hypergeometric
   options$distribution <- "hypergeometric"
   options$lotSize <- 500
-  options$sampleSize <- 100
   options$proportionNonconformingStep <- 0.05
   results <- jaspTools::runAnalysis("CreateAttributePlan", "test.csv", options)
   plotName <- results[["results"]][["createContainer"]][["collection"]][["createContainer_aoqCurve"]][["data"]]
@@ -166,7 +165,6 @@ test_that("Create attribute plan - AOQ Curve match", {
   # 4.3 Poisson
   options$distribution <- "poisson"
   options$lotSize <- 400
-  options$sampleSize <- 50
   options$proportionNonconformingStep <- 0.01
   results <- jaspTools::runAnalysis("CreateAttributePlan", "test.csv", options)
   plotName <- results[["results"]][["createContainer"]][["collection"]][["createContainer_aoqCurve"]][["data"]]
