@@ -1,3 +1,10 @@
+# jaspAcceptanceSampling (development version)
+
+## Fixed
+
+- Make sampling-plan and lot-decision messages translatable as complete sentences.
+- Use Qt placeholders in multiple-plan stage labels so row numbers are displayed.
+
 # jaspAcceptanceSampling Changelog
 
 > **HOW TO READ AND UPDATE THIS CHANGELOG:**

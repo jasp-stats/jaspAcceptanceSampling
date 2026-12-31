@@ -339,7 +339,11 @@ assessPlan <- function(jaspContainer, pos, depend_vars, oc_plan, options, type) 
   if (!is.null(jaspContainer[["riskTable"]])) {
     return ()
   }
-  table <- createJaspTable(title = gettextf("Current plan <b>CAN %s</b> meet the specified risk point(s).", ifelse(assess$OK, "", "NOT")))
+  planTitle <- if (assess$OK)
+    gettext("Current plan <b>CAN</b> meet the specified risk points.")
+  else
+    gettext("Current plan <b>CANNOT</b> meet the specified risk points.")
+  table <- createJaspTable(title = planTitle)
   table$dependOn(dependencies)
   table$addColumnInfo(name = "col_1", title = "", type = "string")
   table$addColumnInfo(name = "col_2", title = gettext("Proportion Non-conforming"), type = "number")
