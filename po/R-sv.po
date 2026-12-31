@@ -2,14 +2,17 @@ msgid ""
 msgstr ""
 "Project-Id-Version: jaspAcceptanceSampling 0.96.4\n"
 "POT-Creation-Date: 2026-12-05 04:41\n"
-"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"Last-Translator: Automatically generated\n"
-"Language-Team: none\n"
+"PO-Revision-Date: 2026-12-31 06:42+0000\n"
+"Last-Translator: Daniel Nylander "
+"<yeagersthlm2@users.noreply.hosted.weblate.org>\n"
+"Language-Team: Swedish <https://hosted.weblate.org/projects/jasp/"
+"jaspacceptancesampling-r/sv/>\n"
 "Language: sv\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 2027.1.0.dev0\n"
 
 msgid "Single Sampling Plan"
 msgstr ""
@@ -21,13 +24,13 @@ msgid "Acceptance Sampling Plan"
 msgstr ""
 
 msgid "Value"
-msgstr ""
+msgstr "Värde"
 
 msgid "Sample"
-msgstr ""
+msgstr "Stickprov"
 
 msgid "Sample Size"
-msgstr ""
+msgstr "Stickprovsstorlek"
 
 msgid "Cum. Sample Size"
 msgstr ""
@@ -342,22 +345,22 @@ msgid "Predictor Coefficients"
 msgstr ""
 
 msgid "Predictor"
-msgstr ""
+msgstr "Prediktor"
 
 msgid "Mean"
-msgstr ""
+msgstr "Medelvärde"
 
 msgid "Median"
-msgstr ""
+msgstr "Median"
 
 msgid "Lower"
-msgstr ""
+msgstr "Nedre"
 
 msgid "95%% Credible Interval"
-msgstr ""
+msgstr "95 %% trovärdighetsintervall"
 
 msgid "Upper"
-msgstr ""
+msgstr "Övre"
 
 msgid ""
 "Coefficients describe the change in log-odds of a defect per one SD increase "
@@ -402,7 +405,7 @@ msgid ""
 msgstr ""
 
 msgid "Density"
-msgstr ""
+msgstr "Täthet"
 
 msgid ""
 "Finite posterior draws for every predictor are required to plot the "
@@ -456,16 +459,16 @@ msgid "MCMC Diagnostics"
 msgstr ""
 
 msgid "Parameter"
-msgstr ""
+msgstr "Parameter"
 
 msgid "SD"
-msgstr ""
+msgstr "SD"
 
 msgid "ESS"
-msgstr ""
+msgstr "ESS"
 
 msgid "R-hat"
-msgstr ""
+msgstr "R-hatt"
 
 msgid ""
 "ESS and R-hat are RStan's traditional raw-draw ESS and split R-hat "
@@ -688,7 +691,7 @@ msgid "Total Defectives in Lot"
 msgstr ""
 
 msgid "Probability"
-msgstr ""
+msgstr "Sannolikhet"
 
 msgid "Inference Decision Table"
 msgstr ""
