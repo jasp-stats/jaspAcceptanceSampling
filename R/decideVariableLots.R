@@ -219,7 +219,11 @@ DecideVariableLotsInternal <- function(jaspResults, dataset = NULL, options, ...
   # Show the decision for the lot.
   if (!is.null(decision)) {
     if (is.null(lotContainer[["decision_output"]])) {
-      decisionOutput <- createJaspHtml(text = gettextf("<u>Decision:</u> <b>%s</b> lot.", ifelse(decision == TRUE, "Accept", "Reject")), position = 2)
+      decisionText <- if (decision == TRUE)
+        gettext("<u>Decision:</u> <b>Accept</b> the lot.")
+      else
+        gettext("<u>Decision:</u> <b>Reject</b> the lot.")
+      decisionOutput <- createJaspHtml(text = decisionText, position = 2)
       decisionOutput$position <- 2
       lotContainer[["decision_output"]] <- decisionOutput
     }

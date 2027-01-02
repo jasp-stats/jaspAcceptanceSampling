@@ -72,7 +72,7 @@ Group
 						id:						sampleSize
 						defaultValue:			30
 						min:					1
-						placeholderText:		qsTr("n %d").arg(rowIndex + 1)
+						placeholderText:		qsTr("n %1").arg(rowIndex + 1)
 						fieldWidth:				50 * preferencesModel.uiScale
 						useExternalBorder:		false
 						showBorder:				true
@@ -88,7 +88,7 @@ Group
 						label: 					""
 						defaultValue:			rowIndex * 3
 						min:					0
-						placeholderText:		qsTr("c %d").arg(rowIndex + 1)
+						placeholderText:		qsTr("c %1").arg(rowIndex + 1)
 						fieldWidth:				50 * preferencesModel.uiScale
 						useExternalBorder:		false
 						showBorder:				true
@@ -104,7 +104,7 @@ Group
 						label: 					""
 						defaultValue:			(rowIndex + 1) == multiplePlanStages.values ? (rowIndex * 3 + 1) : (rowIndex * 3 + 2)
 						min:					1
-						placeholderText:		qsTr("r %d").arg(rowIndex + 1)
+						placeholderText:		qsTr("r %1").arg(rowIndex + 1)
 						fieldWidth:				50 * preferencesModel.uiScale
 						useExternalBorder:		false
 						showBorder:				true
