@@ -71,6 +71,7 @@
 #' @param settingsRejectionThreshold, Rejection threshold r (default 0.05). Consider to Reject when H &gt; a and L &lt; r, where H is the posterior predictive probability that total defects exceed RQL times the lot size and L is the probability that they are below AQL times the lot size. Equality to the acceptance threshold gives Continue.
 #' @param ... options that are not an argument of this function: the options of an older version of the
 #'   analysis, to be used together with `version`. They are upgraded to the options of this version.
+#' @export
 BayesianSSMforAS <- function(
           data = NULL,
           version = "1",
